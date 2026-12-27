@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://howlsmith.com/</loc></url>
-  <url><loc>https://howlsmith.com/help/</loc></url>
-  <url><loc>https://howlsmith.com/privacy/</loc></url>
-  <url><loc>https://howlsmith.com/carry-gone/</loc></url>
-  <url><loc>https://howlsmith.com/carry-gone/privacy.html</loc></url>
-  <url><loc>https://howlsmith.com/huddlemoon/</loc></url>
-  <url><loc>https://howlsmith.com/huddlemoon/privacy.html</loc></url>
-  <url><loc>https://howlsmith.com/dawnward/</loc></url>
-  <url><loc>https://howlsmith.com/dawnward/privacy.html</loc></url>
+  <url><loc>https://howlsmith.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/help/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/privacy/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/carry-gone/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/carry-gone/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/huddlemoon/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/huddlemoon/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/dawnward/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://howlsmith.com/dawnward/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
