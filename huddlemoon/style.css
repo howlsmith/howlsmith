@@ -1,0 +1,55 @@
+/* Huddlemoon's pages: the game's own colours, type and pressable buttons. */
+@font-face { font-family: Mochiy; src: url(mochiy.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Zen; font-weight: 500; src: url(zen500.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Zen; font-weight: 700; src: url(zen700.woff2) format("woff2"); font-display: swap; }
+:root { --ink: #2a1338; --plum: #3b1d57; --plum2: #54307a; --sun: #ffb91a; --sunlip: #c97c00; --rose: #ff8ab4; --sky: #63c3f2; --leaf: #7ccf5d; --grape: #b48cff; --paper: #fff6ec;
+  --head: Mochiy, "Arial Rounded MT Bold", system-ui, sans-serif; --text: Zen, "Hiragino Maru Gothic ProN", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 500 17px/1.6 var(--text); }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+.sky { background: linear-gradient(#5a2f86 0%, #a04a9c 38%, #f0709a 72%, #ffab7a 100%); padding: 44px 0 0; }
+.sky .wrap { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.icon { width: 92px; height: 92px; border-radius: 22px; box-shadow: 0 6px 0 rgba(42, 19, 56, .35); }
+.logo { width: min(520px, 92%); margin: 22px 0 6px; filter: drop-shadow(0 5px 0 rgba(42, 19, 56, .35)); }
+.sky p { margin: 6px 0 0; max-width: 30em; font-weight: 700; font-size: 19px; text-shadow: 0 2px 0 rgba(42, 19, 56, .35); }
+.soon { display: inline-block; margin-top: 18px; padding: 9px 18px 10px; border-radius: 999px; background: var(--ink); font: 400 15px/1.2 var(--head); }
+.shots { display: flex; gap: 16px; justify-content: center; align-items: flex-start; margin: 34px 0 -70px; position: relative; z-index: 1; }
+.shots img { width: 31%; max-width: 230px; border-radius: 22px; border: 5px solid var(--ink); box-shadow: 0 10px 0 rgba(42, 19, 56, .3); background: var(--plum); }
+.shots img:nth-child(2) { transform: translateY(-18px); }
+
+main { padding: 118px 0 30px; }
+h1, h2 { font-family: var(--head); font-weight: 400; line-height: 1.15; margin: 0; }
+h1 { font-size: 34px; color: var(--sun); }
+h2 { font-size: 26px; color: var(--sun); margin: 44px 0 16px; }
+main > .wrap > h2:first-child { margin-top: 0; }
+.lede { font-size: 19px; margin: 12px 0 0; }
+
+.card { background: var(--paper); color: var(--ink); border-radius: 22px; padding: 18px 20px 20px; margin: 0 0 14px; box-shadow: 0 6px 0 rgba(0, 0, 0, .28); }
+.card h3 { font: 400 19px/1.25 var(--head); margin: 0 0 6px; }
+.card p { margin: 0; }
+.card p + p { margin-top: 8px; }
+.card:nth-of-type(4n+1) h3 { color: #b0407a; } .card:nth-of-type(4n+2) h3 { color: #1f77a8; } .card:nth-of-type(4n+3) h3 { color: #3f8427; } .card:nth-of-type(4n) h3 { color: #6b3fc2; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 10px 26px 12px; font: 400 19px/1.1 var(--head); color: var(--ink); background: var(--sun); border-radius: 18px; box-shadow: 0 5px 0 var(--sunlip), 0 9px 14px rgba(20, 6, 34, .28); text-decoration: none; transition: transform .07s, box-shadow .07s; }
+.btn:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--sunlip); }
+.btn:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.write { background: var(--plum); border-radius: 26px; padding: 24px 22px 28px; text-align: center; margin-top: 30px; }
+.write h2 { margin: 0 0 8px; }
+.write p { margin: 0 0 18px; }
+
+.doc h2 { font-size: 22px; margin: 34px 0 8px; }
+.doc p, .doc ul { margin: 0 0 12px; }
+.doc ul { padding-left: 1.2em; }
+.doc .date { opacity: .75; margin-top: 8px; }
+.short { background: var(--plum); border-radius: 22px; padding: 18px 20px; margin: 22px 0 6px; font-weight: 700; }
+.back { display: inline-block; margin: 26px 0 0; font-family: var(--head); text-decoration: none; color: var(--sun); }
+.top { padding: 26px 0 0; } .top img { width: 220px; }
+
+footer { padding: 26px 0 44px; font-size: 15px; opacity: .8; text-align: center; }
+footer a { margin: 0 8px; }
+@media (max-width: 520px) { .sky p { font-size: 17px; } h1 { font-size: 28px; } h2 { font-size: 23px; } .shots { gap: 10px; } .shots img { border-width: 4px; border-radius: 16px; } main { padding-top: 96px; } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
